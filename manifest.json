@@ -1,0 +1,17 @@
+{
+  "name": "Аудиоспектакли Волков.Подмостки",
+  "short_name": "Волков.Подмостки",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "description": "PWA-плеер аудиоспектаклей.",
+  "icons": [
+    {
+      "src": "/assets/icons/manifest-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
